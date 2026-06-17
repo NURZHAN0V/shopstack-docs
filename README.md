@@ -4,7 +4,7 @@
 
 **Статический сайт** — бэкенд ShopStack для просмотра документации не нужен. Соберите и выложите `dist`, раздайте клиентам и разработчикам одну ссылку (например `https://docs.your-domain.com`).
 
-Требования: Node 20+, pnpm 10+ (см. `package.json`).
+Требования: Node 20+, pnpm 10+ (см. `package.json`). Онлайн-docs: [nurzhan0v.github.io/shopstack-docs](https://nurzhan0v.github.io/shopstack-docs/v1.0/ru/).
 
 ## Быстрый старт
 
